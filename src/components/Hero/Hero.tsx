@@ -82,7 +82,7 @@ export default function Hero() {
                         </a>
 
                         <a
-                            href="/resume.pdf.docx"
+                            href="/resume.pdf"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="cv-btn secondary-btn"
